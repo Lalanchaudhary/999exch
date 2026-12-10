@@ -35,7 +35,19 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<!-- Google Ads Tracking -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18600868933"></script>
 
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'AW-18600868933');
+</script>
 </head>
 <body>
   <header>
@@ -48,7 +60,13 @@
   </header>
   <main>
     <section class="hero" id="home" aria-label="999 promotion">
-      <a class="hero-promo-link" href="https://wa.me/917781927815?text=I%20WANT%20ID%20HERE.." onclick="return gtag_report_conversion(this.href)" aria-label="Message 999 on WhatsApp to know more">
+      <a class="hero-promo-link" href="https://wa.me/917781927815?text=I%20WANT%20ID%20HERE.." onclick="if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18600868933/9oICCJPFrskdEMX4yqVF',
+            'value': 1.0,
+            'currency': 'INR'
+        });
+    }" aria-label="Message 999 on WhatsApp to know more">
         <img class="hero-promo" src="star.png" alt="999 — 15% off. Grab now for the best services in the market.">
       </a>
     </section>
