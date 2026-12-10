@@ -1,34 +1,424 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171714">
-  <meta name="description" content="999 studio — thoughtful cuts, timeless style, and good company. Book your next visit.">
-  <title>999 studio — Good hair. Good company.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--ink:#171714;--paper:#f4f0e7;--cream:#e8e1d3;--gold:#c99a54;--muted:#aaa69d;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1180px,calc(100% - 64px));margin:auto}
-    .topline{height:34px;background:var(--gold);color:#201b13;display:flex;align-items:center;justify-content:center;font-size:10px;letter-spacing:.17em;text-transform:uppercase;font-weight:700}.topline span{margin:0 8px;color:#75572f}
-    header{height:82px;display:flex;align-items:center;border-bottom:1px solid #ffffff16;position:relative;z-index:5;background:var(--ink)}.nav{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:35px;height:35px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font:600 19px var(--serif)}.brand-name{font-size:14px;letter-spacing:.2em;font-weight:700}.brand-name small{display:block;font-size:8px;letter-spacing:.31em;color:var(--muted);margin-top:4px}.links{display:flex;align-items:center;gap:34px;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#d0cbc0}.links a:hover{color:var(--gold)}.book-link,.button{display:inline-flex;align-items:center;justify-content:center;gap:11px;background:var(--gold);color:#211a10;padding:15px 22px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;transition:.2s}.book-link:hover,.button:hover{background:#ddb46f;transform:translateY(-2px)}.menu-toggle{display:none;background:none;color:var(--paper);border:0;font-size:24px}
-    .hero{min-height:650px;height:min(730px,calc(100vh - 116px));position:relative;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 77% 46%,#8f623b 0,#63432e 18%,#33291f 39%,#1c1b17 69%,#171714 100%)}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#171714 1%,#171714ee 27%,#17171466 57%,#17171420 100%),linear-gradient(0deg,#171714 0%,transparent 19%,transparent 85%,#17171477 100%);z-index:1}.hero:after{content:"";position:absolute;width:47vw;height:77%;right:4%;top:12%;border:1px solid #d6ab7350;border-radius:50% 50% 0 0;box-shadow:0 0 0 18px #d6ab7307,0 0 90px #d6ab7314}.hero-visual{position:absolute;inset:0;overflow:hidden}.hero-visual:before{content:"";position:absolute;right:10%;top:16%;width:min(35vw,470px);height:76%;border-radius:48% 48% 8px 8px;background:linear-gradient(145deg,#d0a16b 0%,#795438 26%,#40362c 43%,#23221e 78%);opacity:.48;filter:blur(1px)}.hero-visual:after{content:"";position:absolute;right:13%;top:22%;width:min(29vw,390px);height:67%;background:repeating-linear-gradient(90deg,transparent 0 42px,#17171420 43px 44px),linear-gradient(0deg,#171714 0%,transparent 35%,#d4ae7a30 100%);border-radius:48% 48% 0 0;opacity:.75}.hero-inner{position:relative;z-index:2;padding:50px 0;max-width:650px}.eyebrow{font-size:10px;color:var(--gold);letter-spacing:.27em;text-transform:uppercase;font-weight:700;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:32px;height:1px;background:var(--gold)}h1,h2,h3,p{margin-top:0}.hero h1{font:500 clamp(52px,7vw,92px)/.99 var(--serif);letter-spacing:-.045em;margin:27px 0 24px}.hero h1 em{color:var(--gold);font-weight:500}.hero-copy{font-size:14px;line-height:1.9;color:#d0cbc0;max-width:405px;margin-bottom:30px}.hero-actions{display:flex;align-items:center;gap:26px}.text-link{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--paper);border-bottom:1px solid #b9b1a0;padding:0 0 7px}.text-link:hover{color:var(--gold)}.hero-note{position:absolute;z-index:2;right:5%;bottom:8%;font:italic 16px var(--serif);color:#e1c69f;writing-mode:vertical-rl;letter-spacing:.08em}.hero-stamp{position:absolute;z-index:2;right:36%;bottom:9%;width:90px;height:90px;border:1px solid #d0a76d88;border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--gold);font:11px/1.5 var(--serif);transform:rotate(-12deg)}
-    .trust{border-top:1px solid #ffffff13;border-bottom:1px solid #ffffff13;background:#1c1b17}.trust-row{min-height:104px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center}.trust-item{display:flex;align-items:center;justify-content:center;gap:13px;border-right:1px solid #ffffff15;min-height:48px}.trust-item:last-child{border:0}.trust-icon{font:22px var(--serif);color:var(--gold)}.trust-item strong{display:block;font:15px var(--serif);font-weight:500}.trust-item small{display:block;color:var(--muted);font-size:9px;letter-spacing:.11em;text-transform:uppercase;margin-top:4px}
-    section{scroll-margin-top:30px}.section-pad{padding:112px 0}.section-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:44px}.section-head h2{font:500 clamp(36px,4vw,54px)/1.1 var(--serif);letter-spacing:-.03em;margin:15px 0 0}.section-head p{color:var(--muted);font-size:12px;line-height:1.8;max-width:300px;margin-bottom:4px}.services{background:var(--paper);color:var(--ink)}.services .eyebrow{color:#926c3e}.services .eyebrow:before{background:#926c3e}.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service-card{border:1px solid #d8d0c2;padding:30px 28px 27px;min-height:235px;position:relative;transition:.2s}.service-card:hover{background:#ebe4d7;transform:translateY(-4px)}.service-top{display:flex;justify-content:space-between;align-items:center;color:#9f7948;font:22px var(--serif)}.service-top small{font:10px var(--sans);letter-spacing:.1em}.service-card h3{font:500 24px var(--serif);margin:24px 0 9px}.service-card p{font-size:11px;color:#78746b;line-height:1.7;max-width:260px;margin:0}.price{position:absolute;right:27px;bottom:25px;font:16px var(--serif);color:#805d32}
-    .story{background:#201f1b}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.story-art{height:480px;position:relative;background:radial-gradient(ellipse at 45% 40%,#9b7347 0,#695139 23%,#3b3429 48%,#25231e 76%);overflow:hidden}.story-art:before{content:"";position:absolute;left:18%;top:9%;height:100%;width:64%;border:1px solid #d2b08377;border-radius:50% 50% 0 0;box-shadow:inset 0 0 0 15px #17171412,0 0 0 15px #17171416}.story-art:after{content:"R";position:absolute;inset:0;display:grid;place-items:center;color:#e3c397b5;font:200px var(--serif)}.art-label{position:absolute;z-index:1;bottom:23px;left:24px;color:#f4f0e7;font-size:9px;letter-spacing:.2em;text-transform:uppercase}.story-copy h2{font:500 clamp(38px,4vw,54px)/1.12 var(--serif);margin:18px 0 23px}.story-copy h2 em{color:var(--gold);font-weight:500}.story-copy p{font-size:12px;line-height:2;color:#bcb8af;max-width:430px}.story-copy .button{margin-top:12px}
-    .quote{background:var(--gold);color:#201a12;text-align:center;padding:76px 24px}.quote .quote-mark{font:50px/.7 var(--serif);opacity:.45}.quote blockquote{font:500 clamp(23px,3vw,37px)/1.4 var(--serif);max-width:760px;margin:18px auto 20px}.quote cite{font-style:normal;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
-    .visit{background:var(--paper);color:var(--ink)}.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}.visit h2{font:500 clamp(38px,4vw,52px)/1.1 var(--serif);margin:16px 0 22px}.visit p{font-size:12px;line-height:1.9;color:#77736b;max-width:390px}.details{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:22px 30px}.detail{border-top:1px solid #d5cebf;padding-top:12px}.detail small{display:block;color:#947044;font-size:9px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:7px}.detail strong{font:15px var(--serif);font-weight:500}.map-card{min-height:355px;background:linear-gradient(135deg,#b9ab91,#736951);position:relative;overflow:hidden;display:grid;place-items:center}.map-card:before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(32deg,transparent 0 43px,#f1e9d335 44px 47px),repeating-linear-gradient(124deg,transparent 0 65px,#2a322a30 66px 69px)}.map-card:after{content:"";position:absolute;left:48%;top:43%;width:22px;height:22px;background:var(--gold);border:5px solid var(--paper);border-radius:50%;box-shadow:0 0 0 9px #c99a5444}.map-label{position:absolute;z-index:1;left:20px;bottom:20px;background:var(--paper);padding:14px 17px;font:16px var(--serif)}.map-label small{display:block;font:9px var(--sans);letter-spacing:.1em;color:#80796c;margin-top:4px}
-    footer{background:var(--ink);padding:30px 0}.footer-row{display:flex;align-items:center;justify-content:space-between;color:#aaa69d;font-size:9px;letter-spacing:.08em}.footer-links{display:flex;gap:22px}.footer-links a:hover{color:var(--gold)}
-    @media(max-width:760px){.wrap{width:min(100% - 40px,560px)}header{height:70px}.links{display:none;position:absolute;top:69px;left:0;right:0;padding:24px 22px;background:#201f1b;flex-direction:column;align-items:flex-start;gap:22px;border-top:1px solid #ffffff18}.links.open{display:flex}.links .book-link{margin-top:4px}.menu-toggle{display:block}.nav>.book-link{display:none}.hero{min-height:660px;height:calc(100svh - 104px);max-height:790px}.hero:after{width:75vw;height:60%;right:-18%;top:25%}.hero-visual:before{width:65vw;height:62%;right:-4%;top:26%}.hero-visual:after{width:56vw;height:55%;right:2%;top:30%}.hero-inner{padding:20px 0;max-width:470px}.hero h1{font-size:clamp(54px,13vw,76px)}.hero-copy{max-width:330px}.hero-note{right:5%;bottom:11%;font-size:13px}.hero-stamp{right:11%;bottom:24%;width:72px;height:72px;font-size:9px}.trust-row{grid-template-columns:1fr 1fr;padding:13px 0}.trust-item{justify-content:flex-start;padding:12px 3px;border-right:0}.trust-item:nth-child(odd){border-right:1px solid #ffffff15}.trust-item:nth-child(-n+2){border-bottom:1px solid #ffffff15}.trust-item strong{font-size:14px}.section-pad{padding:78px 0}.section-head{display:block;margin-bottom:30px}.section-head p{margin-top:15px}.services-grid{grid-template-columns:1fr}.service-card{min-height:205px}.story-grid,.visit-grid{grid-template-columns:1fr;gap:38px}.story-art{height:360px}.story-copy{order:-1}.visit-grid{gap:30px}.details{gap:20px}.map-card{min-height:280px}.footer-row{flex-wrap:wrap;gap:18px}.footer-links{order:3;width:100%;justify-content:flex-start}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-    /* Show the complete promotional artwork at its native 941px width where it fits. */
-    .hero{display:block;height:auto;min-height:0;max-height:none;overflow:visible;background:#080d19}
-    .hero:before,.hero:after,.hero-visual,.hero-inner,.hero-stamp,.hero-note{display:none}
-    .hero-promo{display:block;width:941px;max-width:100%;height:auto;margin:0 auto}
-    @media(max-width:760px){.hero{height:auto;min-height:0;max-height:none}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>999 STUDIO | 12% OFF</title>
+
+<meta name="description" content="Welcome to 999 STUDIO. Book your first session and get 12% OFF.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #050505;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+:root {
+    --green: #18c978;
+    --mint: #8df5bd;
+    --black: #050505;
+    --white: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+    border-bottom: 1px solid #222;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--mint);
+}
+
+.nav-btn {
+    text-decoration: none;
+    background: var(--green);
+    color: #03120a;
+    padding: 13px 23px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.nav-btn:hover {
+    background: var(--mint);
+    color: #03120a;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+    radial-gradient(ellipse at center, #082316 0%, #07140e 48%, #050505 100%);
+}
+
+/* Subtle patterns */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgba(24,201,120,.16);
+    border-radius: 50%;
+    box-shadow:
+    0 0 80px rgba(24,201,120,.13),
+    inset 0 0 80px rgba(24,201,120,.08);
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: .12;
+    pointer-events: none;
+
+    background-image: radial-gradient(#8df5bd 1px, transparent 1px);
+    background-size: 35px 35px;
+
+    mask-image: linear-gradient(to bottom, transparent, black, transparent);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    animation: fadeUp 1.2s ease;
+}
+
+/* STUDIO TEXT */
+
+.studio-tag {
+    color: var(--mint);
+    font-size: 12px;
+    letter-spacing: 7px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(75px, 14vw, 155px);
+    font-weight: 900;
+    letter-spacing: 10px;
+    line-height: 1;
+
+    background: linear-gradient(
+        180deg,
+        #ffffff 10%,
+        #d7d7d7 45%,
+        #8c8c8c 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    filter: drop-shadow(0 8px 20px rgba(24,201,120,.22));
+}
+
+.studio-name {
+    font-size: 15px;
+    color: var(--mint);
+    letter-spacing: 12px;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-left: 10px;
+}
+
+/* DIVIDER */
+
+.divider {
+    width: 150px;
+    height: 2px;
+    margin: 30px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--green),
+        var(--mint),
+        transparent
+    );
+}
+
+/* DISCOUNT */
+
+.hero h2 {
+    font-size: clamp(65px, 11vw, 115px);
+    font-weight: 900;
+    line-height: 1;
+    color: var(--green);
+    text-shadow: 0 0 35px rgba(24,201,120,.3);
+    margin-top: 15px;
+}
+
+.hero h2 span {
+    color: var(--mint);
+}
+
+.offer-text {
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    color: #ddd;
+    margin-top: 20px;
+}
+
+/* WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+
+    margin-top: 40px;
+    padding: 17px 45px;
+
+    background: linear-gradient(135deg,#18c978,#087a45);
+    color: white;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    border: 1px solid #a5ffd0;
+    border-radius: 50px;
+
+    box-shadow: 0 0 30px rgba(24,201,120,.25);
+    transition: .35s;
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 0 45px rgba(24,201,120,.45);
+}
+
+.whatsapp-btn svg {
+    width: 23px;
+    height: 23px;
+    fill: white;
+}
+
+/* BOTTOM TEXT */
+
+.bottom-text {
+    margin-top: 35px;
+    font-size: 10px;
+    color: #888;
+    letter-spacing: 3px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #080808;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.footer-logo {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.footer-logo span {
+    color: var(--green);
+}
+
+.footer p {
+    color: #777;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* FLOATING WHATSAPP */
+
+.float-whatsapp {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 100;
+
+    background: #18c978;
+    color: white;
+
+    padding: 15px 22px;
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+
+    box-shadow: 0 5px 25px rgba(24,201,120,.3);
+    transition: .3s;
+}
+
+.float-whatsapp:hover {
+    transform: scale(1.08);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px) {
+
+    .navbar {
+        height: 70px;
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-btn {
+        padding: 11px 15px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 600px;
+        padding: 60px 15px;
+    }
+
+    .hero::before {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hero h1 {
+        letter-spacing: 5px;
+    }
+
+    .studio-tag {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+    .studio-name {
+        font-size: 12px;
+        letter-spacing: 8px;
+    }
+
+    .offer-text {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .whatsapp-btn {
+        padding: 15px 30px;
+        font-size: 13px;
+    }
+
+    .bottom-text {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .float-whatsapp {
+        right: 15px;
+        bottom: 15px;
+        padding: 13px 17px;
+        font-size: 11px;
+    }
+}
+
+@media(max-width:380px) {
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero h2 {
+        font-size: 60px;
+    }
+}
+
+</style>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5GBK88RJ"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -49,67 +439,117 @@ gtag('js', new Date());
 gtag('config', 'AW-18600868933');
 </script>
 </head>
+
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="999 studio home"><span class="brand-mark">R</span><span class="brand-name">999<small>S T U D I O</small></span></a>
-      <nav class="links" id="site-nav" aria-label="Main navigation"><a href="#services">Services</a><a href="#story">Our story</a><a href="#visit">Find us</a><a class="book-link" href="#visit">Book a chair <span>↗</span></a></nav>
-      <a class="book-link" href="#visit">Book a chair <span>↗</span></a>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="site-nav">☰</button>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        999<span>.</span> STUDIO
     </div>
-  </header>
-  <main>
-    <section class="hero" id="home" aria-label="999 promotion">
-      <a class="hero-promo-link" href="https://wa.me/918252969481?text=I%20WANT%20ID%20HERE.." onclick="if (typeof gtag === 'function') {
+
+    <ul class="nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#offer">OFFER</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-btn">
+        BOOK NOW
+    </a>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="studio-tag">
+            ✦ PREMIUM STUDIO ✦
+        </div>
+
+        <h1>999</h1>
+
+        <div class="studio-name">
+            STUDIO
+        </div>
+
+        <div class="divider"></div>
+
+        <h2 id="offer">
+            12% <span>OFF</span>
+        </h2>
+
+        <p class="offer-text">
+            ON YOUR FIRST BOOKING
+        </p>
+
+        <a
+        href="https://wa.me/918252969481?text=I%20WANT%20ID%20HERE.."
+        class="whatsapp-btn"
+        target="_blank"
+        onclick="if (typeof gtag === 'function') {
         gtag('event', 'conversion', {
             'send_to': 'AW-18600868933/9oICCJPFrskdEMX4yqVF',
             'value': 1.0,
             'currency': 'INR'
         });
-    }" aria-label="Message 999 on WhatsApp to know more">
-        <img class="hero-promo" src="star.png" alt="999 — 15% off. Grab now for the best services in the market.">
-      </a>
-    </section>
-    <div class="trust"><div class="wrap trust-row">
-      <div class="trust-item"><span class="trust-icon">✂</span><div><strong>Sharp by nature</strong><small>Detail in every cut</small></div></div>
-      <div class="trust-item"><span class="trust-icon">◷</span><div><strong>Your time, well spent</strong><small>Easy appointments</small></div></div>
-      <div class="trust-item"><span class="trust-icon">✦</span><div><strong>Made for everyone</strong><small>All styles welcome</small></div></div>
-      <div class="trust-item"><span class="trust-icon">♡</span><div><strong>Good people, always</strong><small>Come as you are</small></div></div>
-    </div></div>
-    <section class="services section-pad" id="services"><div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">The good stuff</div><h2>Find your fresh.</h2></div><p>From the clean-up to the full reset, we have a seat and a style for you.</p></div>
-      <div class="services-grid">
-        <article class="service-card"><div class="service-top">✂ <small>01 / THE CLASSIC</small></div><h3>The signature cut</h3><p>A considered cut, finished just right. The one you come back for.</p><div class="price">From ₹500</div></article>
-        <article class="service-card"><div class="service-top">◒ <small>02 / THE FINISH</small></div><h3>Beard &amp; detail</h3><p>Shape, tidy, and a warm towel finish. Good grooming, no fuss.</p><div class="price">From ₹350</div></article>
-        <article class="service-card"><div class="service-top">✦ <small>03 / THE RESET</small></div><h3>The full experience</h3><p>A little extra time in the chair. Cut, wash, style, and unwind.</p><div class="price">From ₹900</div></article>
-      </div>
-    </div></section>
-    <section class="story section-pad" id="story"><div class="wrap story-grid">
-      <div class="story-art" role="img" aria-label="Warm, welcoming 999 studio interior"><span class="art-label">Good craft. No rush.</span></div>
-      <div class="story-copy"><div class="eyebrow">A place to settle in</div><h2>More than a cut.<br><em>A proper pause.</em></h2><p>999 studio is built around a simple idea: looking after yourself should feel good. We bring skilled hands, thoughtful service, and an open door to every appointment.</p><p>Whether it's your regular trim or a brand-new look, we'll make sure you leave feeling like yourself—only sharper.</p><a class="button" href="#visit">Meet us here <span>↗</span></a></div>
-    </div></section>
-    <section class="quote"><div class="quote-mark">“</div><blockquote>“The kind of place where they remember your name—and exactly how you like your fade.”</blockquote><cite>A regular in the chair</cite></section>
-    <section class="visit section-pad" id="visit"><div class="wrap visit-grid">
-      <div><div class="eyebrow">Your chair is waiting</div><h2>Drop by.<br>Leave feeling good.</h2><p>Walk in for a quick refresh or book ahead for a little more time. Either way, there's always a warm welcome.</p>
-        <div class="details"><div class="detail"><small>Come find us</small><strong>Your neighborhood, India</strong></div><div class="detail"><small>Give us a call</small><strong>+91 98765 43210</strong></div><div class="detail"><small>We're open</small><strong>Mon – Sun · 10am – 9pm</strong></div><div class="detail"><small>Booking</small><strong>Walk-ins welcome</strong></div></div>
-      </div>
-      <div class="map-card" role="img" aria-label="Illustrated map showing the studio location"><div class="map-label">999 studio<small>Come on in — we're right here</small></div></div>
-    </div></section>
-  </main>
-  <footer><div class="wrap footer-row"><a class="brand" href="#home"><span class="brand-mark">R</span><span class="brand-name">999<small>S T U D I O</small></span></a><span>© 2026 999 studio. Made for good hair days.</span><div class="footer-links"><a href="#services">Services</a><a href="#visit">Visit</a><a href="#home">Instagram ↗</a></div></div></footer>
-  <script>
-    const menuButton = document.querySelector('.menu-toggle');
-    const siteNav = document.querySelector('#site-nav');
-    menuButton.addEventListener('click', () => {
-      const open = siteNav.classList.toggle('open');
-      menuButton.setAttribute('aria-expanded', String(open));
-      menuButton.textContent = open ? '×' : '☰';
-    });
-    siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      siteNav.classList.remove('open');
-      menuButton.setAttribute('aria-expanded', 'false');
-      menuButton.textContent = '☰';
-    }));
-  </script>
+    }"
+        rel="noopener noreferrer">
+
+            <svg viewBox="0 0 24 24">
+                <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7a12 12 0 0 0 5.8 1.5h.1c6.6 0 12-5.4 12-12 0-3.2-1.3-6.1-3.7-8.3ZM12.1 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.3-.4a9.7 9.7 0 0 1-1.5-5.2 9.9 9.9 0 1 1 9.9 9.8Zm5.4-7.4c-.3-.2-1.7-.9-2-.9-.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1-.2.2-.4.2-.7.1-.3-.2-1.2-.5-2.3-1.5-.8-.7-1.3-1.6-1.5-1.9-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.6-1-2.1-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.4-1.1 1.1-1.1 2.5s1.1 2.8 1.3 3c.2.2 2.2 3.4 5.3 4.7.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.2-.3-.3-.6-.5Z"/>
+            </svg>
+
+            BOOK NOW
+
+        </a>
+
+        <div class="bottom-text">
+            YOUR MOMENTS · OUR PASSION
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer" id="contact">
+
+    <div class="footer-logo">
+        999<span>.</span> STUDIO
+    </div>
+
+    <p>
+        PREMIUM PHOTOGRAPHY & CREATIVE STUDIO
+    </p>
+
+    <p>
+        © 2026 999 STUDIO. ALL RIGHTS RESERVED.
+    </p>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+href="https://wa.me/918252969481?text=I%20WANT%20ID%20HERE.."
+class="float-whatsapp"
+target="_blank"
+onclick="return gtag_report_conversion(this.href)"
+rel="noopener noreferrer">
+
+    ☎ BOOK NOW
+
+</a>
+
 </body>
 </html>
